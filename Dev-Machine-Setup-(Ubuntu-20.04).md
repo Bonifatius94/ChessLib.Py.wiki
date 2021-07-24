@@ -25,6 +25,14 @@ cd ChessLib.Py
 sudo snap install code --classic
 ```
 
+For creating builds you can use the Dockerfile-dev script wrapping up the entire build / test
+toolchain as a Docker image. Following command runs build + install + test CI/CD tasks automatically
+for your dev convenience.
+
+```sh
+docker build . --file Dockerfile-dev -t "chesslib-dev"
+```
+
 This should be it. All crucial dev tools have been successfully set up. You're good to go.
 
 ## Full-Stack C / Python IDE Environment
